@@ -65,7 +65,7 @@ Set `EMBEDDING_BACKEND=openai` and/or `LLM_BACKEND=openai` and add `OPENAI_API_K
 ## Run Ingestion
 
 ```bash
-python -m ingestion.sec_ingest --ticker AAPL --max-filings 3
+python -m ingestion.sec_ingest --ticker <ticker> --max-filings 3
 python -m ingestion.build_index
 ```
 
