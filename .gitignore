@@ -205,3 +205,7 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Local SEC / vector data (generated; do not commit)
+data/chroma_db/
+data/sec_filings/
